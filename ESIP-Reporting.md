@@ -1,1 +1,0 @@
-This page is the location for the reporting related to the 2018 GSoC project.
