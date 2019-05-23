@@ -1,1 +1,19 @@
-This page is the location for the reporting related to the 2019 GSoC project titled OrcaCNN: Detecting and Classifying Killer Whales from Acoustic Data
+This page is the location for the reporting related to the 2019 GSoC project titled [OrcaCNN: Detecting and Classifying Killer Whales from Acoustic Data](https://github.com/ESIPFed/gsoc/issues/17)
+
+Student: [Abhishek Singh](https://github.com/ZER-0-NE) Mentor:[Jesse Lopez](https://github.com/yosoyjay) ESIP POC: [Annie Bryant Burgess](https://github.com/abburgess)
+
+### Community Bonding Period (May 6th - May 26th):
+
+Activity:
+
+* Established a communication protocol with [Jesse](https://github.com/yosoyjay)
+* Being very active since the beginning of the project, I have a fair idea of the requirements and the vision of the project. I've communicated the same to [Jesse](https://github.com/yosoyjay).
+* We've decided to keep a consistent code style throughout and to use CoLab for pre-processing and further training.
+* To keep complexity at a minimum and to aid in further template matching process, we decided to pre-process audio files into images as of now.
+* With the help of the [pre-processing steps mentioned and coded out](https://github.com/ZER-0-NE/OrcaCNN-Demo), we will be proceeding the same way.
+* Once we get the [data](https://github.com/axiom-data-science/OrcaCNN/issues/7) within a few days, I will be [standardizing and visualizing the samples](https://github.com/axiom-data-science/OrcaCNN/issues/8)
+
+Next Week's Agenda:
+
+* [Standardize and Visualize](https://github.com/axiom-data-science/OrcaCNN/issues/8)
+
