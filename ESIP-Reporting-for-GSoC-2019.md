@@ -17,3 +17,11 @@ Next Week's Agenda:
 
 * [Standardize and Visualize](https://github.com/axiom-data-science/OrcaCNN/issues/8)
 
+### May 28 - June 10:
+
+Activity:
+
+* Currently, the data is being uploaded into Google Cloud from the drives Jesse received from Dan.
+* For starters, a pre-processing script has been [written with details on the PR](https://github.com/axiom-data-science/OrcaCNN/pull/9) and some changes were made to fit into standards ([#10](https://github.com/axiom-data-science/OrcaCNN/pull/10), [#11](https://github.com/axiom-data-science/OrcaCNN/pull/11)).
+* We are looking to label the incoming data in cloud and to load them efficiently into colab, where further development of the model would take place.
+
