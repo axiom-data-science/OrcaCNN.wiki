@@ -2,7 +2,7 @@ This page is the location for the reporting related to the 2019 GSoC project tit
 
 Student: [Abhishek Singh](https://github.com/ZER-0-NE) Mentor:[Jesse Lopez](https://github.com/yosoyjay) ESIP POC: [Annie Bryant Burgess](https://github.com/abburgess)
 
-### Community Bonding Period (May 6th - May 26th):
+### Community Bonding Period (May 6th - May 27th):
 
 Activity:
 
