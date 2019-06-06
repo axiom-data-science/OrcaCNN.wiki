@@ -1,1 +1,1 @@
-Approaches taken for transferring data to Google to make available in CoLab.
+Approaches taken for transferring data to Google and making it available in CoLab.
