@@ -24,4 +24,6 @@ Activity:
 * Currently, the data is being uploaded into Google Cloud from the drives Jesse received from Dan.
 * For starters, a pre-processing script has been [written with details on the PR](https://github.com/axiom-data-science/OrcaCNN/pull/9) and some changes were made to fit into standards ([#10](https://github.com/axiom-data-science/OrcaCNN/pull/10), [#11](https://github.com/axiom-data-science/OrcaCNN/pull/11)).
 * We are looking to label the incoming data in cloud and to load them efficiently into colab, where further development of the model would take place.
-
+* The data has been uploaded around June 2nd.
+* As discussed with Jesse, a script ([#12](https://github.com/axiom-data-science/OrcaCNN/pull/12)) was developed which divides the samples into fixed-size chunks and compute their spectrogram while maintaining the directory structure.
+* I'll be starting the labeling work for now and we are expecting Dan to fill us on the actual categorization of data on 12th June when he'll be back from the field work.
