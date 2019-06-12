@@ -27,3 +27,10 @@ Activity:
 * The data has been uploaded around June 2nd.
 * As discussed with Jesse, a script ([#12](https://github.com/axiom-data-science/OrcaCNN/pull/12)) was developed which divides the samples into fixed-size chunks and compute their spectrogram while maintaining the directory structure.
 * I'll be starting the labeling work for now and we are expecting Dan to fill us on the actual categorization of data on 12th June when he'll be back from the field work.
+
+### June 10 - June 17:
+
+Activity:
+
+* The Pre-Processing script was complete with this [pull](https://github.com/axiom-data-science/OrcaCNN/pull/15). The Readme has also been updated for new users to catch up on the work.
+* I'm looking for ways to optimize the [Colab notebook](https://github.com/axiom-data-science/OrcaCNN/pull/14) for saving of spectrogram images.
