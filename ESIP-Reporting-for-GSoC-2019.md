@@ -1,6 +1,6 @@
 This page is the location for the reporting related to the 2019 GSoC project titled [OrcaCNN: Detecting and Classifying Killer Whales from Acoustic Data](https://github.com/ESIPFed/gsoc/issues/17)
 
-Student: [Abhishek Singh](https://github.com/ZER-0-NE) Mentor:[Jesse Lopez](https://github.com/yosoyjay) ESIP POC: [Annie Bryant Burgess](https://github.com/abburgess)
+Student: [Abhishek Singh](https://github.com/ZER-0-NE); Mentor: [Jesse Lopez](https://github.com/yosoyjay); ESIP POC: [Annie Bryant Burgess](https://github.com/abburgess)
 
 ### Community Bonding Period (May 6th - May 27th):
 
@@ -32,5 +32,7 @@ Activity:
 
 Activity:
 
-* The Pre-Processing script was complete with this [pull](https://github.com/axiom-data-science/OrcaCNN/pull/15). The Readme has also been updated for new users to catch up on the work.
+* The Pre-Processing script was complete with this [pull](https://github.com/axiom-data-science/OrcaCNN/pull/15) and can be seen [here](https://github.com/axiom-data-science/OrcaCNN/tree/master/PreProcessing). The Readme has also been updated for new users to catch up on the work.
 * I'm looking for ways to optimize the [Colab notebook](https://github.com/axiom-data-science/OrcaCNN/pull/14) for saving of spectrogram images.
+* Moving to the next stage, I've started the labelling work after checking in with Jesse. Currently, I'm downloading the images of both `1s` (which I'll be using) and `3s`(just in case `1s` doesn't work as expected) chunks which I'll be labelling for the detection and classification model.
+* Dan still seems to be in the field and he is supposed to provide us the correct labelling for the classification of pods. There's still time, so we can wait for a few more days.
