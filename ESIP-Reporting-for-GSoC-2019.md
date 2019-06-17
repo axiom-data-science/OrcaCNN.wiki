@@ -41,4 +41,4 @@ Activity:
 
 Activity:
 
-* For chunkSize of `1s`, there seem to be around `161k` samples for the 14 years of data Dan provided. I will be labelling them into positive and negative classes hopefully by the end of this week.
+* For chunkSize of `1s`, there seem to be around `161k` samples for the 14 years of data Dan provided. I will be labelling them into positive and negative classes for the **detection model** hopefully by the end of this week.
