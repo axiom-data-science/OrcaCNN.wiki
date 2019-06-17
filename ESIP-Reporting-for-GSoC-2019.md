@@ -36,3 +36,9 @@ Activity:
 * I'm looking for ways to optimize the [Colab notebook](https://github.com/axiom-data-science/OrcaCNN/pull/14) for saving of spectrogram images.
 * Moving to the next stage, I've started the labelling work after checking in with Jesse. Currently, I'm downloading the images of both `1s` (which I'll be using) and `3s`(just in case `1s` doesn't work as expected) chunks which I'll be labelling for the detection and classification model.
 * Dan still seems to be in the field and he is supposed to provide us the correct labelling for the classification of pods. There's still time, so we can wait for a few more days.
+
+### June 18 - June 24:
+
+Activity:
+
+* For chunkSize of `1s`, there seem to be around `161k` samples for the 14 years of data Dan provided. I will be labelling them into positive and negative classes hopefully by the end of this week.
