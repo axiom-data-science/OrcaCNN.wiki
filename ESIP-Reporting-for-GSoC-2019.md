@@ -55,3 +55,11 @@ Activity:
 
 **Few links which were very useful: [1](https://stats.stackexchange.com/questions/352036/what-should-i-do-when-my-neural-network-doesnt-learn) [2](https://stats.stackexchange.com/questions/365778/what-should-i-do-when-my-neural-network-doesnt-generalize-well) [3](https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607) **
 * As soon as I'm done with labelling, I'll start with the detection model.
+
+### June 24 - July 1:
+
+Activity:
+
+* The labelling has been done, for the detection model. The `pos` and `neg` classes have `20,608` and `20,999` samples respectively. Around 8k images of humpbacks were augmented and added in the negative class.
+* The dataset has been divided in the ratio `70:25:5` into `training`, `validation` and `testing` sets.
+* I'll be doing the training and tuning of hyperparameters for this week to find the optimal model for the `orca` vs `humpbacks` model.
