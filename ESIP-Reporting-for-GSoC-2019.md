@@ -63,3 +63,10 @@ Activity:
 * The labelling has been done, for the detection model. The `pos` and `neg` classes have `20,608` and `20,999` samples respectively. Around 8k images of humpbacks were augmented and added in the negative class.
 * The dataset has been divided in the ratio `70:25:5` into `training`, `validation` and `testing` sets.
 * I'll be doing the training and tuning of hyperparameters for this week to find the optimal model for the `orca` vs `humpbacks` model.
+
+### July 2 - July 15:
+
+Activity:
+
+* The training and finding the optimal hyperparameters with the given data is being carried out while writing this. 
+* Jesse mentioned there is a possibility of getting more humpback samples from MBARI, so I'll be adding those samples too if we get them.
