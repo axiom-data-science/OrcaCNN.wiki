@@ -73,4 +73,5 @@ Activity:
 * I've been training the detection model for quite a few days now (July 2 - July 9), I've reached 95% test accuracy recently using a few conv-conv layers with strides of 3 and 5x5 filter sizes. I've shared some of my approaches [here](https://gist.github.com/ZER-0-NE). I am planning to train for more epochs for the acc-epoch graph given below.
 
 ![graph](https://imgur.com/RMQJqhz)
+
 It shows promising results with ability for more reduction in loss. So, I'm currently trying to train it for more epochs and test it.
