@@ -77,5 +77,5 @@ Activity:
 
 * Meanwhile, last week was fully spent in training and tuning the hyperparameters with testing on unseen samples. The model was so far quite successful in distinguishing between orcas and humpbacks with some false postives.
 * The code was already ready within the start of this phase and after checking in with Jesse, I'll push them. 
-* The code also features a method to find the number and start and end time of orca calls in unseen samples.
+* **The code also features a method to find the number and start and end time of orca calls in unseen samples.**
 * I'll start with the creation of pod-classification dataset and also training of it by the end of this week.
