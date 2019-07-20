@@ -80,3 +80,9 @@ Activity:
 * **The code also features a method to find the number and start and end time of orca calls in unseen samples.**
 * [This](https://thezer00ne.wordpress.com/2019/07/16/developing-the-orca-detection-model-phase-2/) blog post shares my journey in developing the detection model.
 * I'll start with the creation of pod-classification dataset and also training of it by the end of this week.
+
+### July 22 - July 29:
+Activity:
+
+* This week is going to be spent on curating the pod-classification dataset. There are a total of 23 pods in our dataset.
+* As soon as I'm done with the creation of dataset, I'll start with the training of pod-classification model.
