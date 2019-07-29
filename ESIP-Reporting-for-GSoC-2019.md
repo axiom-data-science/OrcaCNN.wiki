@@ -84,5 +84,10 @@ Activity:
 ### July 22 - July 29:
 Activity:
 
-* This week is going to be spent on curating the pod-classification dataset. There are a total of 23 pods in our dataset.
+* This week is going to be spent on curating the pod-classification dataset. There are a total of 22 pods in our dataset.
 * As soon as I'm done with the creation of dataset, I'll start with the training of pod-classification model.
+
+### July 30 - Aug 8:
+Activity:
+
+* Due to a little delay, the training of pod-classification model shall be started after 3rd of August. The same has been communicated to Jesse.
