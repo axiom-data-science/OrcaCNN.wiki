@@ -91,3 +91,4 @@ Activity:
 Activity:
 
 * Due to a little delay, the training of pod-classification model shall be started after 3rd of August. The same has been communicated to Jesse.
+* The dataset has been developed with around 250-300 images in each of the 20 pods (`AJ22` and `AN10` has 0 images). The training and hyperparameter tuning has been simultaneously started on 6th Aug.
