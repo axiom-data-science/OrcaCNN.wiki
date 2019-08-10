@@ -92,3 +92,9 @@ Activity:
 
 * Due to a little delay, the training of pod-classification model shall be started after 3rd of August. The same has been communicated to Jesse.
 * The dataset has been developed with around 250-300 images in each of the 20 pods (`AJ22` and `AN10` has 0 images). The training and hyperparameter tuning has been simultaneously started on 6th Aug.
+
+### Aug 8 - Aug 26:
+Activity:
+
+* After running a few iterations, the accuracies were found to stabilise around 61% on unseen data. To prevent overfitting, techniques like BatchNormalization, Regularizers and Dropouts were applied and tested. BatchNormalization and Regularizers seems to have worse affects and were naturally dropped.
+* Due to the distribution of data among 20 classes, 61% of accuracy was much better than our expectations. The final pod-classification code will be pushed soon along with proper documentation.
