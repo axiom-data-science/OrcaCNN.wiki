@@ -98,3 +98,7 @@ Activity:
 
 * After running a few iterations, the accuracies were found to stabilise around 61% on unseen data. To prevent overfitting, techniques like BatchNormalization, Regularizers and Dropouts were applied and tested. BatchNormalization and Regularizers seems to have worse affects and were naturally dropped.
 * Due to the distribution of data among 20 classes, 61% of accuracy was much better than our expectations. The final pod-classification code will be pushed soon along with proper documentation.
+* *The required milestones have been completed well in time:*
+  - Milestone 1: [Develop data pre-processing methods](https://github.com/axiom-data-science/OrcaCNN/issues/8) (#8)
+  - Milestone 2: [Develop killer whale detection model](https://github.com/axiom-data-science/OrcaCNN/issues/22) (#22)
+  - Milestone 3: [Build model to distinguish between pods in SE Alaska sourced data](https://github.com/axiom-data-science/OrcaCNN/issues/26) (#26)
